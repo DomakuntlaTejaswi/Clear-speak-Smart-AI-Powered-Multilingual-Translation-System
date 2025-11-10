@@ -1,1 +1,0 @@
-# Clear-speak-Smart-AI-Powered-Multilingual-Translation-System
