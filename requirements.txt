@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+alembic
+psycopg2-binary
+pydantic
+transformers
+torch
+sentencepiece
+python-multipart
+python-dotenv
+gunicorn
